@@ -1,0 +1,47 @@
+# WordPress core
+/wp-admin/
+/wp-includes/
+/wp-*.php
+/index.php
+/license.txt
+/readme.html
+/xmlrpc.php
+
+# Local and sensitive configuration
+/wp-config.php
+/.htaccess
+/.htaccess.*
+/*.log
+
+# Third-party plugins and stock WordPress themes
+/wp-content/plugins/
+/wp-content/themes/twenty*/
+
+# Runtime, cache, backup, and upgrade data
+/wp-content/ai1wm-backups/
+/wp-content/cache/
+/wp-content/litespeed/
+/wp-content/upgrade/
+/wp-content/upgrade-temp-backup/
+/wp-content/uploads/wpcf7_uploads/
+/wp-content/uploads/wpcode/cache/
+
+# Uploads are runtime/content data by default
+/wp-content/uploads/
+
+# Generated media and downloaded/generated fonts
+**/*-[0-9]*x[0-9]*.*
+**/*-scaled.*
+**/uploads/fonts/
+
+# Local operating-system and editor noise
+.DS_Store
+Thumbs.db
+desktop.ini
+*.tmp
+*.temp
+*.bak
+*.swp
+
+# project-assets/ is intentionally not ignored. Curated project sources may be
+# added there in a later, separately reviewed change.
